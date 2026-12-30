@@ -1,7 +1,7 @@
 {
   "id": "meetch",
   "name": "Assurance annulation Meetch",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Assurance annulation Meetch : le client paie la prime, la police est souscrite une fois son paiement rapproché.",
   "icon": "umbrella",
   "group": "payment-insurance",
@@ -10,7 +10,7 @@
   ],
   "requires": [],
   "guestflow": ">=3.10.0",
-  "sdk": "^2.100.0",
+  "sdk": "^2.102.0",
   "changelog": {
     "1.0.0": [
       "Première version : assurance annulation Meetch Premium, prix du client = prime Meetch + marge de revente, souscription automatique au premier paiement reçu.",
@@ -33,6 +33,10 @@
       "Séjour annulé : « Transmettre à Meetch » déclare le montant restant à rembourser.",
       "Variable d’e-mail « Notice assurance annulation ».",
       "Demande le SDK 2.100.0 de GuestFlow."
+    ],
+    "1.2.1": [
+      "L'interface du plugin est reconstruite avec des outils à jour ; rien ne change à l'écran.",
+      "Demande le SDK 2.102.0 de GuestFlow."
     ]
   }
 }

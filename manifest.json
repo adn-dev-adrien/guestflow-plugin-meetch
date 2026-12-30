@@ -10,7 +10,7 @@
   ],
   "requires": [],
   "guestflow": ">=3.10.0",
-  "sdk": "^2.99.0",
+  "sdk": "^2.100.0",
   "changelog": {
     "1.0.0": [
       "Première version : assurance annulation Meetch Premium, prix du client = prime Meetch + marge de revente, souscription automatique au premier paiement reçu.",
@@ -32,7 +32,7 @@
       "Un montant modifié est transmis à Meetch, et la ligne d’assurance du client suit après un paiement.",
       "Séjour annulé : « Transmettre à Meetch » déclare le montant restant à rembourser.",
       "Variable d’e-mail « Notice assurance annulation ».",
-      "Demande le SDK 2.99.0 de GuestFlow."
+      "Demande le SDK 2.100.0 de GuestFlow."
     ]
   }
 }
